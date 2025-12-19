@@ -1,0 +1,72 @@
+MQTT
+-----
+MQTT is the most commonly used messaging protocol for the Internet of Things (IoT). MQTT stands for MQ Telemetry Transport.
+The protocol is a set of rules that defines how IoT devices can publish and subscribe to data over the Internet. 
+MQTT is used for messaging and data exchange between IoT and industrial IoT (IIoT) devices, such as embedded devices, sensors, industrial PLCs, etc.
+The protocol is event driven and connects devices using the publish /subscribe (Pub/Sub) pattern. The sender (Publisher) and the receiver (Subscriber) communicate via Topics and are decoupled from each other. 
+The connection between them is handled by the MQTT broker. The MQTT broker filters all incoming messages and distributes them correctly to the Subscribers.
+
+Why Companies Use MQTT
+----------------------
+- It requires minimal resources since it is lightweight and efficient
+- Supports bi-directional messaging between device and cloud
+- Can scale to millions of connected devices
+- Supports reliable message delivery through 3 QoS levels
+- Works well over unreliable networks
+- Security enabled, so it works with TLS and common authentication protocols
+
+Introduction to MQTT Client and MQTT Broker
+-------------------------------------------
+The two main components of the MQTT protocol are the client and the broker. An MQTT client can be any device that runs an MQTT library and connects to an MQTT broker over a network. 
+The publisher and subscriber labels refer to whether the client is publishing or subscribed to receive messages. 
+The MQTT broker, on the other hand, is responsible for receiving all messages, filtering them, and sending them to subscribed clients. 
+The broker also handles client authentication and authorization and holds all clients’ session data with persistent sessions.
+
+What is an MQTT Client?
+------------------------
+In IoT, an MQTT client usually refers to publishers and subscribers. A publisher is a client that sends messages, while a subscriber is a client that receives messages.
+However, an MQTT client can also be a publisher and a subscriber.
+An MQTT client can be any device, ranging from a tiny microcontroller to a gigantic server, that runs an MQTT library and connects to an MQTT broker over a network.
+An MQTT client library is a software module or package that implements the MQTT protocol and provides an interface for devices or applications to communicate using MQTT. 
+These libraries make it easier to add MQTT support to applications or devices without implementing the protocol from scratch.
+
+MQTT client libraries are available for various programming languages and platforms, such as Android, Arduino, C, C++, C#, Go, iOS, Java, JavaScript, .NET, and more. 
+You can find a complete list of available libraries on the MQTT wiki.
+
+The MQTT client can be a typical computer running a graphical MQTT client used for testing purposes.
+Any device that uses the TCP/IP network protocol and has software that implements MQTT client functionality can be called an MQTT client. 
+MQTT is designed to work on top of the TCP/IP protocol, so any device that speaks TCP/IP and implements the MQTT protocol can be an MQTT client. 
+The client implementation of the MQTT protocol is straightforward and streamlined, making it ideally suited for small devices.
+
+What is an MQTT Broker?
+-----------------------
+An MQTT broker is a central hub in the publish/subscribe messaging system that receives messages from publishers and distributes them to subscribers. 
+It plays a critical role in managing the communication flow between MQTT clients and ensuring reliable message delivery.
+
+The functionality of an MQTT Broker includes the following:
+-----------------------------------------------------------
+Handling large numbers of concurrent connections: 
+  Depending on the implementation, a broker can handle millions of concurrently connected MQTT clients. 
+  It enables communication between different devices, networks, and software systems by bridging the gap between them.
+
+Filtering and routing messages: 
+  The broker filters the messages based on the subscription topic and determines which client(s) should receive the message.
+
+Session management: 
+  The broker maintains session data of all connected clients, including subscriptions and missed messages, for clients with persistent sessions.
+
+Authentication and Authorization: 
+  The broker is responsible for authenticating and authorizing clients based on credentials provided by the client. 
+  The broker is extensible, facilitating custom authentication, authorization, and integration into backend systems. 
+  In addition to authentication and authorization, brokers may provide other security features, such as encryption of messages in transit and access control lists.
+
+Scalability, integration, and monitoring: 
+  An MQTT broker must be scalable to handle large volumes of messages and clients, integrate into backend systems, be easy to monitor, and be failure-resistant.
+  To meet these requirements, the MQTT broker must use state-of-the-art event-driven network processing, an open extension system, and standard monitoring providers. 
+  Brokers may also provide advanced features for managing and monitoring the MQTT system, such as message filtering, message persistence, and real-time analytics.
+
+In addition, some MQTT brokers support clustering, which allows multiple instances of the broker to work together to handle large numbers of clients and messages. 
+Beyond message routing, the broker also serves as the crucial integration point between operational technology and IT systems.
+
+
+HiveMQ is an IoT Data Streaming platform, built on MQTT, that meets all of these requirements, providing a robust and scalable solution for the MQTT messaging system.
